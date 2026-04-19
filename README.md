@@ -1,4 +1,6 @@
-# Lucas Portfolio
+# Hi, I'm Lucas! 👋
+
+Welcome to my profile. Check out my **[Personal Portfolio](https://lucasyamamotors.github.io/html-portfolio/)** to see my latest projects and skills.
 
 This is a personal portfolio website built to showcase my web development projects. It serves as a landing page that connects to various web applications and exercises I have developed.
 
